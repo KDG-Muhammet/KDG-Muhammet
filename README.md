@@ -23,10 +23,22 @@
 > NAME       : Muhammet Murat
 > CLASS      : Full Stack Developer
 > LOCATION   : Antwerpen, Belgium
-> MAIN SKILLS: Java, C#, .NET, React, Angular, TypeScript
-> CURRENT XP : Shift Happens (web + VR), GoingRogue
-> STATUS     : Always learning and exploring new tech
+> MAIN SKILLS: Java, C#, .NET, React, Angular, TypeScript, Spring Boot
+> CURRENT XP : Shift Happens (web + VR), GoingRogue (unity), booking-system 
+> STATUS     : Working on booking-system
 ```
+
+---
+
+## 🚀 Quests (Projects)
+
+| 🎯 Quest | 📜 Description | ⚙️ Tech |
+|---|---|---|
+| [**Admin-Webapp-Shift-Happens**](https://github.com/kdg-muhammet/Admin-Webapp-Shift-Happens) | Admin web app | `React (TypeScript) + Tailwind CSS + Babylon.js + Supabase` |
+| [**VR-Application-Shift-Happens**](https://github.com/kdg-muhammet/VR-Application-Shift-Happens) | VR application | `C# + unity` |
+| [**GoingRogue**](https://github.com/kdg-muhammet/GoingRogue) | Game project (in progress) | `unity` |
+| [**Portfolio**](https://github.com/kdg-muhammet/Portfolio) | My personal site | `Angular (TypeScript)` |
+| [**booking-system**](https://github.com/KDG-Muhammet/booking-system)) | appointment/booking site (currently working on) | `react + java spring boot` |
 
 ---
 
@@ -37,9 +49,9 @@
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="48" height="48" alt="Java" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" width="48" height="48" alt="C#" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="48" height="48" alt="TypeScript" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="48" height="48" alt="JavaScript" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="48" height="48" alt="HTML5" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="48" height="48" alt="CSS3" />
+  <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48"" /> 
 </p>
 
 ### 🛡️ Frontend
@@ -59,7 +71,6 @@
   <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
   <img src="https://img.shields.io/badge/Entity_Framework-512BD4?style=for-the-badge&logo=nuget&logoColor=white" alt="Entity Framework" />
   <img src="https://img.shields.io/badge/REST_API-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
 </p>
 
 ### 🧰 Tools
@@ -71,40 +82,12 @@
 
 ---
 
-## 🚀 Quests (Projects)
-
-| 🎯 Quest | 📜 Description | ⚙️ Tech |
-|---|---|---|
-| [**Admin-Webapp-Shift-Happens**](https://github.com/kdg-muhammet/Admin-Webapp-Shift-Happens) | Admin web app (in progress) | `TypeScript` |
-| [**VR-Application-Shift-Happens**](https://github.com/kdg-muhammet/VR-Application-Shift-Happens) | VR application (in progress) | `C#` |
-| [**GoingRogue**](https://github.com/kdg-muhammet/GoingRogue) | Game project (in progress) | `ShaderLab` |
-| [**Portfolio**](https://github.com/kdg-muhammet/Portfolio) | My personal site | `CSS` |
-
----
-
-## 📊 Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kdg-muhammet&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117" height="170" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kdg-muhammet&layout=compact&theme=radical&hide_border=true&bg_color=0d1117" height="170" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=kdg-muhammet&theme=radical&hide_border=true&background=0d1117" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kdg-muhammet&theme=react-dark&hide_border=true&bg_color=0d1117&color=7CFC9A&line=7CFC9A&point=FFFFFF" alt="Activity graph" width="100%" />
-</p>
-
----
-
 ## 📫 Contact
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/your-handle"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:you@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/kdg-muhammet/Portfolio"><img src="https://img.shields.io/badge/Portfolio-7CFC9A?style=for-the-badge&logo=githubpages&logoColor=black" alt="Portfolio" /></a>
+  <a href="www.linkedin.com/in/muhammet-murat-mm3"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:muhammetmurat3@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://kdg-muhammet.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-7CFC9A?style=for-the-badge&logo=githubpages&logoColor=black" alt="Portfolio" /></a>
 </p>
 
 <p align="center">
